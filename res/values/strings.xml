@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Frame Android</string>
+    <string name="wallpaper_name">Frame Android Live Wallpaper</string>
+    <string name="wallpaper_description">Video, web/HTML, image/GIF and liquid live wallpapers. Unofficial Android build inspired by Frame Rust.</string>
+</resources>
